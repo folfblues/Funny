@@ -1,0 +1,296 @@
+{
+    "type":  "midnight",
+    "raw":  {
+                "BLACK_500":  "#00000050",
+                "BRAND_260":  "#FFFFFF",
+                "BRAND_360":  "#FFFFFF",
+                "BRAND_560":  "#000000",
+                "BRAND_500":  "#121212",
+                "ORANGE_260":  "#FFFFFF",
+                "ORANGE_300":  "#FFFFFF",
+                "ORANGE_330":  "#FFFFFF",
+                "ORANGE_345":  "#FFFFFF",
+                "ORANGE_360":  "#FFFFFF",
+                "ORANGE_400":  "#FFFFFF",
+                "ORANGE_430":  "#FFFFFF",
+                "ORANGE_460":  "#FFFFFF",
+                "ORANGE_500":  "#FFFFFF",
+                "ORANGE_530":  "#FFFFFF",
+                "ORANGE_560":  "#FFFFFF",
+                "ORANGE_600":  "#FFFFFF",
+                "ORANGE_630":  "#FFFFFF",
+                "ORANGE_660":  "#FFFFFF",
+                "ORANGE_700":  "#FFFFFF",
+                "YELLOW_260":  "#FFFFFF",
+                "YELLOW_300":  "#FFFFFF",
+                "YELLOW_330":  "#FFFFFF",
+                "YELLOW_345":  "#FFFFFF",
+                "YELLOW_360":  "#FFFFFF",
+                "YELLOW_400":  "#FFFFFF",
+                "YELLOW_430":  "#FFFFFF",
+                "YELLOW_460":  "#FFFFFF",
+                "YELLOW_500":  "#FFFFFF",
+                "YELLOW_530":  "#FFFFFF",
+                "YELLOW_560":  "#FFFFFF",
+                "YELLOW_600":  "#FFFFFF",
+                "YELLOW_630":  "#FFFFFF",
+                "YELLOW_660":  "#FFFFFF",
+                "YELLOW_700":  "#FFFFFF",
+                "RED_430":  "#009AFF",
+                "PLUM_14":  "#222222",
+                "PRIMARY_800":  "#222222",
+                "PLUM_1":  "#FFFFFF",
+                "PLUM_22":  "#000000",
+                "PRIMARY_660":  "#000000",
+                "PRIMARY_700":  "#000000",
+                "PRIMARY_560":  "#000000",
+                "PRIMARY_600":  "#000000",
+                "PRIMARY_630":  "#000000",
+                "PLUM_15":  "#121212",
+                "PLUM_17":  "#000000",
+                "PLUM_18":  "#000000",
+                "PLUM_19":  "#000000",
+                "PLUM_20":  "#000000",
+                "PLUM_23":  "#000000",
+                "PLUM_24":  "#000000"
+            },
+    "semantic":  {
+                     "BACKGROUND_TERTIARY":  {
+                                                 "type":  "color",
+                                                 "value":  "#000000"
+                                             },
+                     "BACKGROUND_ACCENT":  {
+                                               "type":  "color",
+                                               "value":  "#121212"
+                                           },
+                     "BACKGROUND_SECONDARY":  {
+                                                  "type":  "color",
+                                                  "value":  "#000000"
+                                              },
+                     "BACKGROUND_MODIFIER_ACCENT":  {
+                                                        "type":  "color",
+                                                        "value":  "#121212"
+                                                    },
+                     "DIVIDER_STRONG":  {
+                                            "type":  "color",
+                                            "value":  "#000000"
+                                        },
+                     "DIVIDER_SUBTLE":  {
+                                            "type":  "color",
+                                            "value":  "#000000"
+                                        },
+                     "BORDER_SUBTLE":  {
+                                           "type":  "color",
+                                           "value":  "#000000"
+                                       },
+                     "SPINE_DEFAULT":  {
+                                           "type":  "color",
+                                           "value":  "#000000"
+                                       },
+                     "SPOILER_HIDDEN_BACKGROUND":  {
+                                                       "type":  "color",
+                                                       "value":  "#121212"
+                                                   },
+                     "SPOILER_REVEALED_BACKGROUND":  {
+                                                         "type":  "color",
+                                                         "value":  "#121212"
+                                                     },
+                     "STAGE_CARD_PILL_BG":  {
+                                                "type":  "color",
+                                                "value":  "#000000"
+                                            },
+                     "STATUS_DANGER":  {
+                                           "type":  "color",
+                                           "value":  "#000000"
+                                       },
+                     "STATUS_DANGER_BACKGROUND":  {
+                                                      "type":  "color",
+                                                      "value":  "#000000"
+                                                  },
+                     "STATUS_DANGER_TEXT":  {
+                                                "type":  "color",
+                                                "value":  "#FFFFFF"
+                                            },
+                     "STATUS_DND":  {
+                                        "type":  "color",
+                                        "value":  "#ff6161"
+                                    },
+                     "STATUS_IDLE":  {
+                                         "type":  "color",
+                                         "value":  "#ffbc5b"
+                                     },
+                     "STATUS_OFFLINE":  {
+                                            "type":  "color",
+                                            "value":  "#202020"
+                                        },
+                     "STATUS_ONLINE":  {
+                                           "type":  "color",
+                                           "value":  "#48bc46"
+                                       },
+                     "STATUS_POSITIVE":  {
+                                             "type":  "color",
+                                             "value":  "#000000"
+                                         },
+                     "STATUS_POSITIVE_BACKGROUND":  {
+                                                        "type":  "color",
+                                                        "value":  "#000000"
+                                                    },
+                     "STATUS_POSITIVE_TEXT":  {
+                                                  "type":  "color",
+                                                  "value":  "#FFFFFF"
+                                              },
+                     "STATUS_SPEAKING":  {
+                                             "type":  "color",
+                                             "value":  "#000000"
+                                         },
+                     "STATUS_WARNING":  {
+                                            "type":  "color",
+                                            "value":  "#FFFFFF"
+                                        },
+                     "STATUS_WARNING_BACKGROUND":  {
+                                                       "type":  "color",
+                                                       "value":  "#000000"
+                                                   },
+                     "STATUS_WARNING_TEXT":  {
+                                                 "type":  "color",
+                                                 "value":  "#FFFFFF"
+                                             },
+                     "TEXT_BRAND":  {
+                                        "type":  "color",
+                                        "value":  "#FFFFFF"
+                                    },
+                     "TEXT_DANGER":  {
+                                         "type":  "color",
+                                         "value":  "#FFFFFF"
+                                     },
+                     "TEXT_LINK":  {
+                                       "type":  "color",
+                                       "value":  "#009AFF"
+                                   },
+                     "TEXT_LINK_LOW_SATURATION":  {
+                                                      "type":  "color",
+                                                      "value":  "#6d82ff"
+                                                  },
+                     "TEXT_LOW_CONTRAST":  {
+                                               "type":  "color",
+                                               "value":  "#FFFFFF"
+                                           },
+                     "TEXT_MESSAGE_PREVIEW_LOW_SAT":  {
+                                                          "type":  "color",
+                                                          "value":  "#FFFFFF"
+                                                      },
+                     "TEXT_MUTED":  {
+                                        "type":  "color",
+                                        "value":  "#7f7f7f"
+                                    },
+                     "TEXT_MUTED_ON_DEFAULT":  {
+                                                   "type":  "color",
+                                                   "value":  "#FFFFFF"
+                                               },
+                     "TEXT_NORMAL":  {
+                                         "type":  "color",
+                                         "value":  "#FFFFFF"
+                                     },
+                     "TEXT_POSITIVE":  {
+                                           "type":  "color",
+                                           "value":  "#FFFFFF"
+                                       },
+                     "TEXT_PRIMARY":  {
+                                          "type":  "color",
+                                          "value":  "#FFFFFF"
+                                      },
+                     "TEXT_SECONDARY":  {
+                                            "type":  "color",
+                                            "value":  "#FFFFFF"
+                                        },
+                     "TEXT_WARNING":  {
+                                          "type":  "color",
+                                          "value":  "#FFFFFF"
+                                      },
+                     "THEME_LOCKED_BLUR_FALLBACK":  {
+                                                        "type":  "color",
+                                                        "value":  "#000000"
+                                                    },
+                     "THREAD_CHANNEL_SPINE":  {
+                                                  "type":  "color",
+                                                  "value":  "#FFFFFF"
+                                              },
+                     "TOAST_BG":  {
+                                      "type":  "color",
+                                      "value":  "#000000"
+                                  },
+                     "TYPING_INDICATOR_BG":  {
+                                                 "type":  "color",
+                                                 "value":  "#000000"
+                                             },
+                     "USER_PROFILE_HEADER_OVERFLOW_BACKGROUND":  {
+                                                                     "type":  "color",
+                                                                     "value":  "#000000"
+                                                                 },
+                     "VOICE_VIDEO_VIDEO_TILE_BACKGROUND":  {
+                                                               "type":  "color",
+                                                               "value":  "#000000"
+                                                           },
+                     "VOICE_VIDEO_VIDEO_TILE_BLUR_FALLBACK":  {
+                                                                  "type":  "color",
+                                                                  "value":  "#000000"
+                                                              },
+                     "WHITE":  {
+                                   "type":  "color",
+                                   "value":  "#FFFFFF"
+                               },
+                     "SCROLLBAR_THIN_THUMB":  {
+                                                  "type":  "color",
+                                                  "value":  "#FFFFFF"
+                                              },
+                     "SCROLLBAR_THIN_TRACK":  {
+                                                  "type":  "color",
+                                                  "value":  "#000000"
+                                              },
+                     "SCROLLBAR_AUTO_THUMB":  {
+                                                  "type":  "color",
+                                                  "value":  "#FFFFFF"
+                                              },
+                     "REDESIGN_BUTTON_TERTIARY_BACKGROUND":  {
+                                                                 "type":  "color",
+                                                                 "value":  "#000000"
+                                                             },
+                     "REDESIGN_CHAT_INPUT_BACKGROUND":  {
+                                                            "type":  "color",
+                                                            "value":  "#000000"
+                                                        },
+                     "SCROLLBAR_AUTO_TRACK":  {
+                                                  "type":  "color",
+                                                  "value":  "#FFFFFF"
+                                              },
+                     "REDESIGN_INPUT_CONTROL_SELECTED":  {
+                                                             "type":  "color",
+                                                             "value":  "#36393E"
+                                                         },
+                     "INTERACTIVE_MUTED":  {
+                                               "type":  "color",
+                                               "value":  "#121212"
+                                           },
+                     "CHAT_INPUT_CONTAINER_BACKGROUND":  {
+                                                             "type":  "color",
+                                                             "value":  "#000000"
+                                                         },
+                     "MENTION_BADGE":  {
+                                           "type":  "color",
+                                           "value":  "#ff6161"
+                                       },
+                     "REDESIGN_MENTION_BADGE":  {
+                                                    "type":  "color",
+                                                    "value":  "#ff6161"
+                                                },
+                     "CHANNEL_BACKGROUND_DEFAULT":  {
+                                                        "value":  "#000000",
+                                                        "type":  "color"
+                                                    }
+                 },
+    "background":  {
+                       "url":  "https://i.imgur.com/LalJbQ1.jpeg",
+                       "blur":  0.5,
+                       "opacity":  0.25
+                   }
+}

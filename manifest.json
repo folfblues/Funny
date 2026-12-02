@@ -1,0 +1,15 @@
+{
+    "id":  "folfblues.amoled-theo",
+    "name":  "AMOLED Theo",
+    "description":  "Mod of wiwiichan anime amoled theme",
+    "authors":  [
+                    {
+                        "name":  "wiwiichan",
+                        "id":  "725075745671479296"
+                    }
+                ],
+    "version":  "1.0.0",
+    "main":  "bundle.json",
+    "type":  "theme",
+    "url":  "https://raw.githubusercontent.com/folfblues/Funny/refs/heads/main/unbound/bundle.json"
+}
