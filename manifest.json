@@ -11,5 +11,5 @@
     "version":  "1.0.0",
     "main":  "bundle.json",
     "type":  "theme",
-    "url":  "https://raw.githubusercontent.com/folfblues/Funny/refs/heads/main/unbound/bundle.json"
+    "url": "https://raw.githubusercontent.com/folfblues/Funny/refs/heads/main/bundle.json"
 }
